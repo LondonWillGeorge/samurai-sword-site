@@ -1,55 +1,5 @@
 import { MapPin, Clock, User } from 'lucide-react';
-
-const schools = [
-  {
-    name: 'Tsunami Yodokan',
-    instructor: 'Shihan Mike Selvey 8th Dan Kyoshi',
-    address: '12, Beynon Road, Carshalton, Surrey SM5 3RL',
-    schedule: 'Tuesdays 20:30 - 22:00',
-  },
-  {
-    name: 'Kyushin Yodokan',
-    instructor: 'Geoff Murray 6th Dan Kyoshi',
-    address: 'Cowfold Village Hall RH13 8AA',
-    schedule: 'Thursdays 19:00 - 20:30',
-  },
-  {
-    name: 'Tengu Yodokan',
-    instructor: 'Richard Jones 4th Dan Renshi',
-    address: '5A The Southend, Ledbury HR8 2EY',
-    schedule: 'Wednesdays 19:00',
-  },
-  {
-    name: 'Tonbo Yodokan',
-    instructor: 'Renshi Deniss Nikandrovs 4th Dan',
-    address: '12, Beynon Road, Carshalton, Surrey SM5 3RL',
-    schedule: 'Tuesdays 19:00 - 20:30',
-  },
-  {
-    name: 'Fudoshin Yodokan',
-    instructor: 'Sensei Sofia Demetri 3rd Dan',
-    address: 'Charles Major Centre, Duppas Hill Terrace, CR0 4BA',
-    schedule: 'Thursdays 19:30 - 21:30',
-  },
-  {
-    name: 'Yabane Yodokan',
-    instructor: 'Sensei Crusoe Robinson 3rd Dan',
-    address: 'Emmanuel United Reform Church, West Wickham, BR4 9JS',
-    schedule: 'Wednesdays 20:00 - 22:00',
-  },
-  {
-    name: 'Myoga Yodokan',
-    instructor: 'Sensei Danny Udvarlaky 2nd Dan',
-    address: 'The Youth Centre, Bromley Parish Church, Church Road, Bromley BR2 0EG',
-    schedule: 'Thursdays 20:00 - 21:30',
-  },
-  {
-    name: 'Kensho Yodokan',
-    instructor: 'Sensei Adam Bigden 2nd Dan',
-    address: 'Hempstead Village Hall (behind All Saints Church), 169 Hempstead Road, Hempstead, Gillingham, Kent ME7 3QG',
-    schedule: 'Thursdays 19:30 - 20:30 - then half hour extra from Jan 2027!',
-  },
-];
+import { schools } from '@/data/schools';
 
 export const SchoolsSection = () => {
   return (
